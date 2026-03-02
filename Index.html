@@ -1,0 +1,1357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Customized Furniture Dubai – Bespoke Luxury Interiors</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+  :root {
+    --gold: #C9A96E;
+    --gold-light: #E8D5B0;
+    --dark: #0D0D0D;
+    --dark-2: #141414;
+    --dark-3: #1E1E1E;
+    --dark-4: #2A2A2A;
+    --cream: #F5F0E8;
+    --text-muted: #888;
+    --text-light: #CCC;
+  }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    background: var(--dark);
+    color: var(--cream);
+    font-family: 'DM Sans', sans-serif;
+    font-weight: 300;
+    overflow-x: hidden;
+  }
+
+  /* ── NOISE OVERLAY ── */
+  body::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.04'/%3E%3C/svg%3E");
+    pointer-events: none;
+    z-index: 1000;
+    opacity: 0.5;
+  }
+
+  /* ── NAV ── */
+  nav {
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    z-index: 999;
+    padding: 24px 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: linear-gradient(to bottom, rgba(13,13,13,0.95), transparent);
+    backdrop-filter: blur(2px);
+  }
+
+  .nav-logo {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.5rem;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    color: var(--gold);
+    text-decoration: none;
+  }
+
+  .nav-links {
+    display: flex;
+    gap: 40px;
+    list-style: none;
+  }
+
+  .nav-links a {
+    color: var(--text-light);
+    text-decoration: none;
+    font-size: 0.8rem;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    transition: color 0.3s;
+  }
+
+  .nav-links a:hover { color: var(--gold); }
+
+  .nav-cta {
+    background: transparent;
+    border: 1px solid var(--gold);
+    color: var(--gold);
+    padding: 10px 28px;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 0.78rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    cursor: pointer;
+    text-decoration: none;
+    transition: all 0.3s;
+  }
+
+  .nav-cta:hover {
+    background: var(--gold);
+    color: var(--dark);
+  }
+
+  /* ── HERO ── */
+  .hero {
+    height: 100vh;
+    position: relative;
+    display: flex;
+    align-items: flex-end;
+    padding: 0 60px 100px;
+    overflow: hidden;
+  }
+
+  .hero-bg {
+    position: absolute;
+    inset: 0;
+    background: 
+      linear-gradient(to bottom, rgba(13,13,13,0.2) 0%, rgba(13,13,13,0.7) 60%, var(--dark) 100%),
+      url('https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=1800&q=80') center/cover no-repeat;
+    animation: slowZoom 20s ease-in-out infinite alternate;
+  }
+
+  @keyframes slowZoom {
+    from { transform: scale(1); }
+    to { transform: scale(1.05); }
+  }
+
+  .hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 800px;
+  }
+
+  .hero-tag {
+    display: inline-block;
+    font-size: 0.72rem;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    color: var(--gold);
+    border-left: 2px solid var(--gold);
+    padding-left: 16px;
+    margin-bottom: 28px;
+    animation: fadeUp 1s ease 0.2s both;
+  }
+
+  .hero h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(3.5rem, 7vw, 7rem);
+    font-weight: 300;
+    line-height: 1.0;
+    margin-bottom: 28px;
+    animation: fadeUp 1s ease 0.4s both;
+  }
+
+  .hero h1 em {
+    font-style: italic;
+    color: var(--gold);
+  }
+
+  .hero-desc {
+    font-size: 1.05rem;
+    line-height: 1.8;
+    color: var(--text-light);
+    max-width: 520px;
+    margin-bottom: 48px;
+    animation: fadeUp 1s ease 0.6s both;
+  }
+
+  .hero-actions {
+    display: flex;
+    gap: 20px;
+    animation: fadeUp 1s ease 0.8s both;
+  }
+
+  .btn-primary {
+    background: var(--gold);
+    color: var(--dark);
+    padding: 16px 40px;
+    font-size: 0.8rem;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    text-decoration: none;
+    font-family: 'DM Sans', sans-serif;
+    transition: all 0.3s;
+    display: inline-block;
+  }
+
+  .btn-primary:hover {
+    background: var(--gold-light);
+    transform: translateY(-2px);
+  }
+
+  .btn-outline {
+    border: 1px solid rgba(201,169,110,0.5);
+    color: var(--gold);
+    padding: 16px 40px;
+    font-size: 0.8rem;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    text-decoration: none;
+    font-family: 'DM Sans', sans-serif;
+    transition: all 0.3s;
+    display: inline-block;
+  }
+
+  .btn-outline:hover {
+    border-color: var(--gold);
+    background: rgba(201,169,110,0.1);
+  }
+
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(40px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  /* ── SECTION BASE ── */
+  section { padding: 120px 60px; }
+
+  .section-tag {
+    font-size: 0.72rem;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    color: var(--gold);
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 20px;
+  }
+
+  .section-tag::before {
+    content: '';
+    width: 40px;
+    height: 1px;
+    background: var(--gold);
+  }
+
+  h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(2.4rem, 4vw, 4rem);
+    font-weight: 300;
+    line-height: 1.15;
+    margin-bottom: 24px;
+  }
+
+  h2 em { font-style: italic; color: var(--gold); }
+
+  /* ── INTRO STRIP ── */
+  .intro-strip {
+    background: var(--dark-3);
+    padding: 80px 60px;
+    display: grid;
+    grid-template-columns: 1fr 1px 1fr 1px 1fr;
+    gap: 0;
+    border-top: 1px solid rgba(201,169,110,0.15);
+    border-bottom: 1px solid rgba(201,169,110,0.15);
+  }
+
+  .stat-divider {
+    background: rgba(201,169,110,0.2);
+  }
+
+  .stat-item {
+    padding: 20px 60px;
+    text-align: center;
+  }
+
+  .stat-number {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 3.5rem;
+    font-weight: 300;
+    color: var(--gold);
+    line-height: 1;
+    margin-bottom: 8px;
+  }
+
+  .stat-label {
+    font-size: 0.78rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--text-muted);
+  }
+
+  /* ── WHY US ── */
+  .why-us {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 100px;
+    align-items: center;
+  }
+
+  .why-img-wrap {
+    position: relative;
+  }
+
+  .why-img-main {
+    width: 100%;
+    height: 580px;
+    object-fit: cover;
+  }
+
+  .why-img-accent {
+    position: absolute;
+    bottom: -40px;
+    right: -40px;
+    width: 260px;
+    height: 200px;
+    object-fit: cover;
+    border: 6px solid var(--dark);
+  }
+
+  .why-gold-line {
+    position: absolute;
+    top: -20px;
+    left: -20px;
+    width: 120px;
+    height: 120px;
+    border-top: 2px solid var(--gold);
+    border-left: 2px solid var(--gold);
+  }
+
+  .why-content p {
+    color: var(--text-muted);
+    line-height: 1.9;
+    margin-bottom: 40px;
+    font-size: 1rem;
+  }
+
+  .features-list {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    margin-bottom: 48px;
+  }
+
+  .feature-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+  }
+
+  .feature-icon {
+    width: 36px;
+    height: 36px;
+    border: 1px solid rgba(201,169,110,0.4);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    font-size: 1rem;
+  }
+
+  .feature-item span {
+    font-size: 0.88rem;
+    color: var(--text-light);
+    line-height: 1.6;
+    padding-top: 6px;
+  }
+
+  /* ── SERVICES ── */
+  .services-section { background: var(--dark-2); }
+
+  .services-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-bottom: 70px;
+  }
+
+  .services-header p {
+    color: var(--text-muted);
+    max-width: 380px;
+    line-height: 1.8;
+    font-size: 0.95rem;
+  }
+
+  .services-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2px;
+  }
+
+  .service-card {
+    position: relative;
+    overflow: hidden;
+    cursor: pointer;
+  }
+
+  .service-card img {
+    width: 100%;
+    height: 420px;
+    object-fit: cover;
+    transition: transform 0.6s ease;
+    display: block;
+  }
+
+  .service-card:hover img { transform: scale(1.08); }
+
+  .service-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to top, rgba(13,13,13,0.9) 0%, rgba(13,13,13,0.2) 60%, transparent 100%);
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: 36px 32px;
+    transition: background 0.4s;
+  }
+
+  .service-card:hover .service-overlay {
+    background: linear-gradient(to top, rgba(13,13,13,0.95) 0%, rgba(13,13,13,0.5) 80%, rgba(13,13,13,0.1) 100%);
+  }
+
+  .service-num {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 0.75rem;
+    letter-spacing: 0.2em;
+    color: var(--gold);
+    margin-bottom: 10px;
+  }
+
+  .service-card h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.7rem;
+    font-weight: 400;
+    margin-bottom: 12px;
+  }
+
+  .service-card p {
+    font-size: 0.84rem;
+    color: var(--text-muted);
+    line-height: 1.7;
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.5s ease, opacity 0.4s;
+    opacity: 0;
+  }
+
+  .service-card:hover p {
+    max-height: 100px;
+    opacity: 1;
+  }
+
+  .service-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 16px;
+    font-size: 0.75rem;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--gold);
+    text-decoration: none;
+    max-height: 0;
+    overflow: hidden;
+    opacity: 0;
+    transition: max-height 0.5s ease, opacity 0.4s;
+  }
+
+  .service-card:hover .service-link {
+    max-height: 40px;
+    opacity: 1;
+  }
+
+  /* ── BACKLINKS SECTION ── */
+  .backlinks-section {
+    background: var(--dark-3);
+    border-top: 1px solid rgba(201,169,110,0.1);
+  }
+
+  .backlinks-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 2px;
+    margin-top: 60px;
+  }
+
+  .backlink-card {
+    background: var(--dark-4);
+    padding: 40px 32px;
+    text-decoration: none;
+    transition: all 0.35s;
+    display: block;
+    position: relative;
+    overflow: hidden;
+    border-bottom: 2px solid transparent;
+  }
+
+  .backlink-card::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(135deg, rgba(201,169,110,0.06), transparent);
+    opacity: 0;
+    transition: opacity 0.35s;
+  }
+
+  .backlink-card:hover {
+    border-bottom-color: var(--gold);
+    transform: translateY(-4px);
+  }
+
+  .backlink-card:hover::before { opacity: 1; }
+
+  .backlink-icon {
+    font-size: 2rem;
+    margin-bottom: 20px;
+    display: block;
+  }
+
+  .backlink-card h4 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.2rem;
+    font-weight: 400;
+    color: var(--cream);
+    margin-bottom: 10px;
+  }
+
+  .backlink-card p {
+    font-size: 0.8rem;
+    color: var(--text-muted);
+    line-height: 1.7;
+  }
+
+  .backlink-arrow {
+    position: absolute;
+    top: 36px;
+    right: 32px;
+    color: var(--gold);
+    font-size: 1.2rem;
+    opacity: 0;
+    transform: translateX(-8px);
+    transition: all 0.35s;
+  }
+
+  .backlink-card:hover .backlink-arrow {
+    opacity: 1;
+    transform: translateX(0);
+  }
+
+  /* ── PROCESS ── */
+  .process-section { background: var(--dark); }
+
+  .process-steps {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 0;
+    margin-top: 70px;
+    position: relative;
+  }
+
+  .process-steps::before {
+    content: '';
+    position: absolute;
+    top: 36px;
+    left: 10%;
+    right: 10%;
+    height: 1px;
+    background: linear-gradient(to right, transparent, var(--gold), transparent);
+  }
+
+  .process-step {
+    padding: 0 30px;
+    text-align: center;
+    position: relative;
+  }
+
+  .step-num {
+    width: 72px;
+    height: 72px;
+    border: 1px solid var(--gold);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.4rem;
+    color: var(--gold);
+    margin: 0 auto 32px;
+    background: var(--dark);
+    position: relative;
+    z-index: 1;
+  }
+
+  .process-step h4 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.25rem;
+    font-weight: 400;
+    margin-bottom: 14px;
+  }
+
+  .process-step p {
+    font-size: 0.84rem;
+    color: var(--text-muted);
+    line-height: 1.8;
+  }
+
+  /* ── PORTFOLIO ── */
+  .portfolio-section { background: var(--dark-2); }
+
+  .portfolio-masonry {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: auto;
+    gap: 4px;
+    margin-top: 60px;
+  }
+
+  .port-item {
+    overflow: hidden;
+    position: relative;
+  }
+
+  .port-item:nth-child(1) { grid-row: span 2; }
+  .port-item:nth-child(4) { grid-row: span 2; }
+
+  .port-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    min-height: 280px;
+    transition: transform 0.7s ease;
+    display: block;
+  }
+
+  .port-item:hover img { transform: scale(1.06); }
+
+  .port-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(13,13,13,0);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background 0.4s;
+  }
+
+  .port-item:hover .port-overlay { background: rgba(13,13,13,0.5); }
+
+  .port-label {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.4rem;
+    color: var(--cream);
+    opacity: 0;
+    transform: translateY(16px);
+    transition: all 0.4s;
+  }
+
+  .port-item:hover .port-label { opacity: 1; transform: translateY(0); }
+
+  /* ── FLOORING PARTNER ── */
+  .partner-section {
+    background: linear-gradient(135deg, var(--dark-3), var(--dark-2));
+    border-top: 1px solid rgba(201,169,110,0.12);
+    border-bottom: 1px solid rgba(201,169,110,0.12);
+  }
+
+  .partner-inner {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 100px;
+    align-items: center;
+  }
+
+  .partner-content p {
+    color: var(--text-muted);
+    line-height: 1.9;
+    margin-bottom: 24px;
+    font-size: 0.95rem;
+  }
+
+  .partner-img {
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+  }
+
+  .partner-links {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    margin-top: 36px;
+  }
+
+  .partner-link {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    text-decoration: none;
+    color: var(--text-light);
+    font-size: 0.88rem;
+    letter-spacing: 0.05em;
+    padding: 14px 0;
+    border-bottom: 1px solid rgba(255,255,255,0.06);
+    transition: color 0.3s;
+  }
+
+  .partner-link:hover { color: var(--gold); }
+
+  .partner-link::before {
+    content: '→';
+    color: var(--gold);
+    font-size: 1rem;
+  }
+
+  /* ── TESTIMONIALS ── */
+  .testimonials-section { background: var(--dark); }
+
+  .testimonials-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    margin-top: 60px;
+  }
+
+  .testimonial-card {
+    background: var(--dark-3);
+    padding: 40px 36px;
+    border-left: 2px solid rgba(201,169,110,0.3);
+    transition: border-color 0.3s;
+  }
+
+  .testimonial-card:hover { border-left-color: var(--gold); }
+
+  .quote-mark {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 4rem;
+    color: var(--gold);
+    opacity: 0.4;
+    line-height: 1;
+    margin-bottom: 20px;
+  }
+
+  .testimonial-card blockquote {
+    font-size: 0.94rem;
+    line-height: 1.9;
+    color: var(--text-light);
+    font-style: italic;
+    margin-bottom: 28px;
+  }
+
+  .testimonial-author {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+  }
+
+  .author-avatar {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background: var(--dark-4);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.1rem;
+    color: var(--gold);
+    border: 1px solid rgba(201,169,110,0.3);
+  }
+
+  .author-name {
+    font-size: 0.88rem;
+    color: var(--cream);
+    margin-bottom: 3px;
+  }
+
+  .author-loc {
+    font-size: 0.75rem;
+    color: var(--text-muted);
+    letter-spacing: 0.1em;
+  }
+
+  /* ── CTA ── */
+  .cta-section {
+    position: relative;
+    padding: 160px 60px;
+    text-align: center;
+    overflow: hidden;
+  }
+
+  .cta-bg {
+    position: absolute;
+    inset: 0;
+    background:
+      linear-gradient(rgba(13,13,13,0.75), rgba(13,13,13,0.75)),
+      url('https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=1800&q=80') center/cover no-repeat;
+  }
+
+  .cta-content { position: relative; z-index: 2; }
+
+  .cta-section h2 {
+    font-size: clamp(3rem, 5vw, 5rem);
+    margin-bottom: 20px;
+  }
+
+  .cta-section p {
+    color: var(--text-muted);
+    font-size: 1.05rem;
+    margin-bottom: 50px;
+    max-width: 500px;
+    margin-left: auto;
+    margin-right: auto;
+    line-height: 1.8;
+  }
+
+  .cta-actions {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+  }
+
+  /* ── FOOTER ── */
+  footer {
+    background: var(--dark-2);
+    padding: 80px 60px 40px;
+    border-top: 1px solid rgba(201,169,110,0.1);
+  }
+
+  .footer-top {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr;
+    gap: 60px;
+    margin-bottom: 60px;
+  }
+
+  .footer-brand p {
+    font-size: 0.88rem;
+    color: var(--text-muted);
+    line-height: 1.9;
+    margin-top: 20px;
+    max-width: 280px;
+  }
+
+  .footer-col h5 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1rem;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 24px;
+  }
+
+  .footer-col ul { list-style: none; }
+  .footer-col ul li { margin-bottom: 12px; }
+  .footer-col ul a {
+    color: var(--text-muted);
+    text-decoration: none;
+    font-size: 0.85rem;
+    transition: color 0.3s;
+  }
+  .footer-col ul a:hover { color: var(--gold); }
+
+  .footer-bottom {
+    padding-top: 32px;
+    border-top: 1px solid rgba(255,255,255,0.06);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .footer-bottom p {
+    font-size: 0.78rem;
+    color: var(--text-muted);
+    letter-spacing: 0.08em;
+  }
+
+  /* ── SCROLL REVEAL ── */
+  .reveal {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+  }
+
+  .reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  /* ── AREAS SERVED ── */
+  .areas-section { background: var(--dark-3); }
+
+  .areas-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 50px;
+  }
+
+  .area-tag {
+    border: 1px solid rgba(201,169,110,0.25);
+    padding: 10px 24px;
+    font-size: 0.8rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--text-light);
+    transition: all 0.3s;
+  }
+
+  .area-tag:hover {
+    border-color: var(--gold);
+    color: var(--gold);
+    background: rgba(201,169,110,0.06);
+  }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a href="#" class="nav-logo">LUXECRAFT DUBAI</a>
+  <ul class="nav-links">
+    <li><a href="#services">Services</a></li>
+    <li><a href="#portfolio">Portfolio</a></li>
+    <li><a href="#process">Process</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <a href="https://wa.me/971503900299" class="nav-cta">Get a Quote</a>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-content">
+    <div class="hero-tag">Bespoke Furniture Atelier — Dubai, UAE</div>
+    <h1>Crafting <em>Timeless</em><br>Interiors for<br>Dubai Homes</h1>
+    <p class="hero-desc">Hand-crafted, made-to-measure furniture built around your vision, your space, and your lifestyle — from Palm Jumeirah villas to Downtown Dubai penthouses.</p>
+    <div class="hero-actions">
+      <a href="https://customizedfurniture.ae/" class="btn-primary">Start Your Project</a>
+      <a href="https://customizedfurniture.ae/clients-projects/" class="btn-outline">View Portfolio</a>
+    </div>
+  </div>
+</section>
+
+<!-- STATS STRIP -->
+<div class="intro-strip">
+  <div class="stat-item">
+    <div class="stat-number">850+</div>
+    <div class="stat-label">Projects Completed</div>
+  </div>
+  <div class="stat-divider"></div>
+  <div class="stat-item">
+    <div class="stat-number">14</div>
+    <div class="stat-label">Years of Craftsmanship</div>
+  </div>
+  <div class="stat-divider"></div>
+  <div class="stat-item">
+    <div class="stat-number">100%</div>
+    <div class="stat-label">Bespoke — No Two Alike</div>
+  </div>
+</div>
+
+<!-- WHY US -->
+<section>
+  <div class="why-us">
+    <div class="why-img-wrap reveal">
+      <div class="why-gold-line"></div>
+      <img class="why-img-main" src="https://images.unsplash.com/photo-1631679706909-1844bbd07221?w=900&q=80" alt="Luxury custom furniture Dubai">
+      <img class="why-img-accent" src="https://images.unsplash.com/photo-1616594039964-ae9021a400a0?w=500&q=80" alt="Bespoke furniture detail">
+    </div>
+    <div class="why-content reveal">
+      <div class="section-tag">Why Choose Us</div>
+      <h2>Dubai's Premier<br>Bespoke <em>Furniture</em><br>Studio</h2>
+      <p>Every piece we create is born from a conversation — your lifestyle, preferences, and space guide our artisans from concept to completion. We blend European craftsmanship with a deep understanding of UAE aesthetics and climate requirements.</p>
+      <div class="features-list">
+        <div class="feature-item">
+          <div class="feature-icon">🪵</div>
+          <span>Premium solid woods & exotic veneers, climate-treated for UAE heat</span>
+        </div>
+        <div class="feature-item">
+          <div class="feature-icon">📐</div>
+          <span>Full custom sizing — every centimeter built for your space</span>
+        </div>
+        <div class="feature-item">
+          <div class="feature-icon">🎨</div>
+          <span>Unlimited finishes: lacquer, patina, brushed metals & upholstery</span>
+        </div>
+        <div class="feature-item">
+          <div class="feature-icon">🚚</div>
+          <span>White-glove delivery & professional installation included</span>
+        </div>
+      </div>
+      <a href="https://wa.me/971503900299" class="btn-primary">Book a Consultation</a>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="services-section" id="services">
+  <div class="services-header reveal">
+    <div>
+      <div class="section-tag">Our Specialties</div>
+      <h2>Furniture for<br>Every <em>Space</em></h2>
+    </div>
+    <p>From statement living room centerpieces to custom office systems — we design and build furniture that elevates every room.</p>
+  </div>
+  <div class="services-grid">
+    <div class="service-card reveal">
+      <img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=800&q=80" alt="Custom sofas Dubai">
+      <div class="service-overlay">
+        <div class="service-num">01</div>
+        <h3>Custom Sofas & Seating</h3>
+        <p>Upholstered to your exact specifications — fabric, leather, shape, and configuration all tailored for you.</p>
+        <a href="#contact" class="service-link">Enquire Now →</a>
+      </div>
+    </div>
+    <div class="service-card reveal">
+      <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=800&q=80" alt="Bedroom furniture Dubai">
+      <div class="service-overlay">
+        <div class="service-num">02</div>
+        <h3>Bedroom Collections</h3>
+        <p>Bespoke beds, wardrobes, and nightstands built for Dubai villa master suites and apartment bedrooms.</p>
+        <a href="#contact" class="service-link">Enquire Now →</a>
+      </div>
+    </div>
+    <div class="service-card reveal">
+      <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=800&q=80" alt="Kitchen furniture Dubai">
+      <div class="service-overlay">
+        <div class="service-num">03</div>
+        <h3>Kitchen & Dining</h3>
+        <p>Custom kitchen cabinetry, dining tables, and bar units that bring luxury living to the heart of your home.</p>
+        <a href="#contact" class="service-link">Enquire Now →</a>
+      </div>
+    </div>
+    <div class="service-card reveal">
+      <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?w=800&q=80" alt="Home office furniture Dubai">
+      <div class="service-overlay">
+        <div class="service-num">04</div>
+        <h3>Home Office Systems</h3>
+        <p>Productivity-focused custom desks, bookshelves, and storage systems designed for modern Dubai professionals.</p>
+        <a href="#contact" class="service-link">Enquire Now →</a>
+      </div>
+    </div>
+    <div class="service-card reveal">
+      <img src="https://images.unsplash.com/photo-1567538096630-e0c55bd6374c?w=800&q=80" alt="Outdoor furniture Dubai">
+      <div class="service-overlay">
+        <div class="service-num">05</div>
+        <h3>Outdoor & Terrace</h3>
+        <p>UV-resistant, weather-proof furniture for Dubai's outdoor terraces, pools, and garden spaces.</p>
+        <a href="#contact" class="service-link">Enquire Now →</a>
+      </div>
+    </div>
+    <div class="service-card reveal">
+      <img src="https://images.unsplash.com/photo-1618220179428-22790b461013?w=800&q=80" alt="Commercial furniture Dubai">
+      <div class="service-overlay">
+        <div class="service-num">06</div>
+        <h3>Commercial Interiors</h3>
+        <p>Offices, restaurants, hotels — we craft commercial-grade bespoke furniture for Business Bay and DIFC.</p>
+        <a href="#contact" class="service-link">Enquire Now →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section class="process-section" id="process">
+  <div class="reveal" style="text-align:center; max-width:600px; margin:0 auto;">
+    <div class="section-tag" style="justify-content:center; margin-bottom:16px;">Our Process</div>
+    <h2>From Vision<br>to <em>Reality</em></h2>
+  </div>
+  <div class="process-steps">
+    <div class="process-step reveal">
+      <div class="step-num">I</div>
+      <h4>Consultation</h4>
+      <p>We visit your Dubai property for a comprehensive briefing, measurements, and style discussion — free of charge.</p>
+    </div>
+    <div class="process-step reveal">
+      <div class="step-num">II</div>
+      <h4>3D Design</h4>
+      <p>Our designers present detailed 3D renders and material samples before a single cut is made.</p>
+    </div>
+    <div class="process-step reveal">
+      <div class="step-num">III</div>
+      <h4>Crafting</h4>
+      <p>Master craftsmen build your piece in our Dubai workshop using premium materials with climate adaptations.</p>
+    </div>
+    <div class="process-step reveal">
+      <div class="step-num">IV</div>
+      <h4>Delivery</h4>
+      <p>White-glove delivery, professional installation, and final walkthrough — all included in our service.</p>
+    </div>
+  </div>
+</section>
+
+<!-- PORTFOLIO -->
+<section class="portfolio-section" id="portfolio">
+  <div class="reveal">
+    <div class="section-tag">Our Work</div>
+    <h2>Recent <em>Projects</em><br>Across Dubai</h2>
+  </div>
+  <div class="portfolio-masonry">
+    <div class="port-item">
+      <img src="https://images.unsplash.com/photo-1616594039964-ae9021a400a0?w=800&q=80" alt="Palm Jumeirah Villa">
+      <div class="port-overlay"><div class="port-label">Palm Jumeirah Villa</div></div>
+    </div>
+    <div class="port-item">
+      <img src="https://images.unsplash.com/photo-1613545325278-f24b0cae1224?w=800&q=80" alt="Downtown Dubai Penthouse">
+      <div class="port-overlay"><div class="port-label">Downtown Penthouse</div></div>
+    </div>
+    <div class="port-item">
+      <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800&q=80" alt="Dubai Marina Apartment">
+      <div class="port-overlay"><div class="port-label">Dubai Marina Apartment</div></div>
+    </div>
+    <div class="port-item">
+      <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=800&q=80" alt="Business Bay Office">
+      <div class="port-overlay"><div class="port-label">Business Bay Office</div></div>
+    </div>
+    <div class="port-item">
+      <img src="https://images.unsplash.com/photo-1631679706909-1844bbd07221?w=800&q=80" alt="Jumeirah Bedroom">
+      <div class="port-overlay"><div class="port-label">Jumeirah Villa Bedroom</div></div>
+    </div>
+    <div class="port-item">
+      <img src="https://images.unsplash.com/photo-1618220179428-22790b461013?w=800&q=80" alt="Arabian Ranches">
+      <div class="port-overlay"><div class="port-label">Arabian Ranches</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- FURNITURE COLLECTIONS BACKLINKS -->
+<section class="backlinks-section">
+  <div class="reveal">
+    <div class="section-tag">Explore Collections</div>
+    <h2>Discover Our Full Range of<br><em>Customized Furniture</em> in Dubai</h2>
+    <p style="color:var(--text-muted); max-width:560px; line-height:1.9; margin-top:16px; font-size:0.95rem;">
+      From bespoke doors and Arabic majlis sofas to dining chairs and TV units — explore every category at <a href="https://customizedfurniture.ae/" style="color:var(--gold); text-decoration:none;">Customized Furniture Dubai</a>, your destination for handcrafted made-to-measure pieces across the UAE.
+    </p>
+  </div>
+  <div class="backlinks-grid">
+    <a href="https://customizedfurniture.ae/" class="backlink-card">
+      <span class="backlink-icon">🏠</span>
+      <h4>Customized Furniture Dubai</h4>
+      <p>Explore the complete range of bespoke, made-to-measure furniture crafted for UAE homes and commercial spaces.</p>
+      <span class="backlink-arrow">→</span>
+    </a>
+    <a href="https://customizedfurniture.ae/doors/mdf-doors/" class="backlink-card">
+      <span class="backlink-icon">🚪</span>
+      <h4>MDF Doors Dubai</h4>
+      <p>Premium custom MDF doors with precision finishes — tailored to fit any Dubai villa or apartment perfectly.</p>
+      <span class="backlink-arrow">→</span>
+    </a>
+    <a href="https://customizedfurniture.ae/sofa/arabic-majlis-sofa/" class="backlink-card">
+      <span class="backlink-icon">🛋️</span>
+      <h4>Arabic Majlis Sofa</h4>
+      <p>Authentic, handcrafted Arabic majlis sofas bringing traditional Gulf elegance to modern Dubai interiors.</p>
+      <span class="backlink-arrow">→</span>
+    </a>
+    <a href="https://customizedfurniture.ae/chairs/" class="backlink-card">
+      <span class="backlink-icon">🪑</span>
+      <h4>Custom Chairs Dubai</h4>
+      <p>Bespoke chairs crafted in your choice of fabric, leather, wood, and finish for any room or setting.</p>
+      <span class="backlink-arrow">→</span>
+    </a>
+    <a href="https://customizedfurniture.ae/living-room/tv-unit/" class="backlink-card">
+      <span class="backlink-icon">📺</span>
+      <h4>Custom TV Units</h4>
+      <p>Sleek, made-to-measure TV units and media consoles designed to elevate Dubai living room aesthetics.</p>
+      <span class="backlink-arrow">→</span>
+    </a>
+    <a href="https://customizedfurniture.ae/doors/" class="backlink-card">
+      <span class="backlink-icon">🏛️</span>
+      <h4>Custom Doors Dubai</h4>
+      <p>Handcrafted bespoke doors in wood, MDF, and composite materials — designed for UAE villas and apartments.</p>
+      <span class="backlink-arrow">→</span>
+    </a>
+    <a href="https://customizedfurniture.ae/chairs/dining-chairs/" class="backlink-card">
+      <span class="backlink-icon">🍽️</span>
+      <h4>Dining Chairs Dubai</h4>
+      <p>Elegant custom dining chairs upholstered and crafted to complement any bespoke dining table or kitchen.</p>
+      <span class="backlink-arrow">→</span>
+    </a>
+    <a href="https://customizedfurniture.ae/" class="backlink-card">
+      <span class="backlink-icon">✨</span>
+      <h4>All Furniture Collections</h4>
+      <p>Browse our full catalogue of customized furniture for living rooms, bedrooms, offices, and outdoor spaces.</p>
+      <span class="backlink-arrow">→</span>
+    </a>
+  </div>
+</section>
+
+<!-- PARTNER IMAGERY -->
+<section class="partner-section">
+  <div class="partner-inner">
+    <div class="partner-content reveal">
+      <div class="section-tag">Complete Collections</div>
+      <h2>Every Room,<br><em>Perfectly</em><br>Furnished</h2>
+      <p>From the entrance door to the living room sofa — every element of your Dubai home can be crafted to order. Browse our full collections at <strong style="color:var(--gold);">Customized Furniture Dubai</strong> for a truly cohesive interior vision.</p>
+      <p>Whether you're furnishing a Palm Jumeirah villa, a Downtown Dubai apartment, or a Business Bay office — we have the perfect bespoke piece for every space and budget.</p>
+      <div class="partner-links">
+        <a href="https://customizedfurniture.ae/" class="partner-link">Customized Furniture Dubai — Full Range</a>
+        <a href="https://customizedfurniture.ae/doors/mdf-doors/" class="partner-link">MDF Doors Dubai</a>
+        <a href="https://customizedfurniture.ae/sofa/arabic-majlis-sofa/" class="partner-link">Arabic Majlis Sofa Collection</a>
+        <a href="https://customizedfurniture.ae/living-room/tv-unit/" class="partner-link">Custom TV Units Dubai</a>
+      </div>
+    </div>
+    <div class="reveal">
+      <img class="partner-img" src="https://images.unsplash.com/photo-1567538096630-e0c55bd6374c?w=900&q=80" alt="Dubai interior flooring and furniture">
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials-section">
+  <div class="reveal" style="text-align:center;">
+    <div class="section-tag" style="justify-content:center; margin-bottom:16px;">Client Words</div>
+    <h2>What Dubai <em>Homeowners</em><br>Say About Us</h2>
+  </div>
+  <div class="testimonials-grid">
+    <div class="testimonial-card reveal">
+      <div class="quote-mark">"</div>
+      <blockquote>Absolutely breathtaking work. They transformed our Palm Jumeirah villa with furniture that looks like it belongs in an architectural magazine. The quality is extraordinary.</blockquote>
+      <div class="testimonial-author">
+        <div class="author-avatar">S</div>
+        <div>
+          <div class="author-name">Sara Al Mansouri</div>
+          <div class="author-loc">Palm Jumeirah Villa</div>
+        </div>
+      </div>
+    </div>
+    <div class="testimonial-card reveal">
+      <div class="quote-mark">"</div>
+      <blockquote>Our Downtown Dubai apartment went from ordinary to extraordinary. Every piece was perfectly measured and the finishes are exactly what I envisioned. Highly recommend!</blockquote>
+      <div class="testimonial-author">
+        <div class="author-avatar">J</div>
+        <div>
+          <div class="author-name">James Harrison</div>
+          <div class="author-loc">Downtown Dubai Apartment</div>
+        </div>
+      </div>
+    </div>
+    <div class="testimonial-card reveal">
+      <div class="quote-mark">"</div>
+      <blockquote>Professional, punctual, and the craftsmanship is second to none. Our dining chairs and TV unit are absolutely stunning — a complete five-star experience.</blockquote>
+      <div class="testimonial-author">
+        <div class="author-avatar">L</div>
+        <div>
+          <div class="author-name">Laila Khouri</div>
+          <div class="author-loc">Business Bay Office</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- AREAS SERVED -->
+<section class="areas-section">
+  <div class="reveal">
+    <div class="section-tag">We Come to You</div>
+    <h2>Serving All of <em>Dubai</em><br>& the UAE</h2>
+  </div>
+  <div class="areas-tags reveal">
+    <span class="area-tag">Downtown Dubai</span>
+    <span class="area-tag">Dubai Marina</span>
+    <span class="area-tag">Palm Jumeirah</span>
+    <span class="area-tag">Business Bay</span>
+    <span class="area-tag">Jumeirah</span>
+    <span class="area-tag">Arabian Ranches</span>
+    <span class="area-tag">DIFC</span>
+    <span class="area-tag">Dubai Hills</span>
+    <span class="area-tag">Mirdif</span>
+    <span class="area-tag">Deira</span>
+    <span class="area-tag">Al Barsha</span>
+    <span class="area-tag">Motor City</span>
+    <span class="area-tag">JVC</span>
+    <span class="area-tag">Abu Dhabi</span>
+    <span class="area-tag">Sharjah</span>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-section" id="contact">
+  <div class="cta-bg"></div>
+  <div class="cta-content reveal">
+    <div class="section-tag" style="justify-content:center; margin-bottom:20px;">Begin Your Journey</div>
+    <h2>Ready to <em>Transform</em><br>Your Space?</h2>
+    <p>Book a free in-home consultation anywhere in Dubai. We'll bring samples, take measurements, and craft a design you'll love.</p>
+    <div class="cta-actions">
+      <a href="tel:+971000000000" class="btn-primary">Call Us Today</a>
+      <a href="https://wa.me/971000000000" class="btn-outline">WhatsApp Consultation</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-top">
+    <div class="footer-brand">
+      <a href="#" class="nav-logo">LUXECRAFT DUBAI</a>
+      <p>Bespoke furniture atelier serving Dubai's finest homes, villas, and commercial spaces since 2010. Every piece is hand-crafted, made-to-measure, and built to last.</p>
+    </div>
+    <div class="footer-col">
+      <h5>Services</h5>
+      <ul>
+        <li><a href="#services">Custom Sofas</a></li>
+        <li><a href="#services">Bedroom Furniture</a></li>
+        <li><a href="#services">Kitchen & Dining</a></li>
+        <li><a href="#services">Office Systems</a></li>
+        <li><a href="#services">Outdoor Furniture</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h5>Our Collections</h5>
+      <ul>
+        <li><a href="https://customizedfurniture.ae/">Customized Furniture Dubai</a></li>
+        <li><a href="https://customizedfurniture.ae/doors/">Custom Doors Dubai</a></li>
+        <li><a href="https://customizedfurniture.ae/doors/mdf-doors/">MDF Doors</a></li>
+        <li><a href="https://customizedfurniture.ae/sofa/arabic-majlis-sofa/">Arabic Majlis Sofa</a></li>
+        <li><a href="https://customizedfurniture.ae/chairs/">Chairs Dubai</a></li>
+        <li><a href="https://customizedfurniture.ae/chairs/dining-chairs/">Dining Chairs</a></li>
+        <li><a href="https://customizedfurniture.ae/living-room/tv-unit/">TV Units Dubai</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h5>Areas</h5>
+      <ul>
+        <li><a href="#">Downtown Dubai</a></li>
+        <li><a href="#">Dubai Marina</a></li>
+        <li><a href="#">Palm Jumeirah</a></li>
+        <li><a href="#">Business Bay</a></li>
+        <li><a href="#">Jumeirah</a></li>
+        <li><a href="#">Arabian Ranches</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2025 LuxeCraft Dubai — All Rights Reserved.</p>
+    <p>Furniture crafted for the UAE lifestyle · <a href="https://customizedfurniture.ae/" style="color:var(--gold); text-decoration:none;">Customized Furniture Dubai</a></p>
+  </div>
+</footer>
+
+<script>
+  // Scroll reveal
+  const reveals = document.querySelectorAll('.reveal');
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach((entry, i) => {
+      if (entry.isIntersecting) {
+        setTimeout(() => entry.target.classList.add('visible'), i * 80);
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.1, rootMargin: '0px 0px -60px 0px' });
+
+  reveals.forEach(el => observer.observe(el));
+
+  // Nav scroll effect
+  window.addEventListener('scroll', () => {
+    const nav = document.querySelector('nav');
+    if (window.scrollY > 80) {
+      nav.style.background = 'rgba(13,13,13,0.97)';
+      nav.style.backdropFilter = 'blur(12px)';
+      nav.style.borderBottom = '1px solid rgba(201,169,110,0.1)';
+    } else {
+      nav.style.background = 'linear-gradient(to bottom, rgba(13,13,13,0.95), transparent)';
+      nav.style.backdropFilter = 'blur(2px)';
+      nav.style.borderBottom = 'none';
+    }
+  });
+</script>
+</body>
+</html>
